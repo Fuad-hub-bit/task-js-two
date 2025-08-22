@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Təxmin oyunu</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 20px;
+        }
+        input{
+            width: 80px;
+            padding: 5px;
+            font-size: 16px;
+            text-align: center;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+            outline: none;
+        }
+    
+        
+        button{
+            padding: 6px 12px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            background-color: #28a745;
+            color: white;
+            cursor: pointer;
+            margin-left: 5px;
+            transition: 0.3s;
+        }
+        button:hover{
+            background-color: #218838;
+        }
+        .container{
+            margin-bottom: 15px;
+        }
+
+    </style>
+</head>
+<body>
+    <h2>Ədəd təxmini oyunu</h2>
+    <div class="container">
+        <label>Sadə rejim(0-10): </label>
+        <input type="number" id="easy" placeholder="0-10" min="0">
+       <button onclick="checkEasy()"> Sadə təxmin et</button>
+    </div>
+    <div class="container">
+        <label>Mürəkkəb rejim(0-25):</label>
+        <input type="number" id="hard" placeholder="0-25" min="0">
+        <button onclick="checkHard()"> Mürəkkəb təxmin et</button>
+    </div>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
